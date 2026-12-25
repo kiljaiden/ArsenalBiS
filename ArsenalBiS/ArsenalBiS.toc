@@ -1,0 +1,30 @@
+## Interface: 30300
+## Title: |cff5fd0f0Arsenal|r BiS
+## Notes: Tu equipo ideal por clase, especialización y fase: qué llevas, qué te falta y dónde cae. /arsenal
+## Author: Don Arequipa
+## Version: 2.1.1
+## IconTexture: Interface\AddOns\ArsenalBiS\Media\Emblema
+## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## OptionalDeps: PathwatchBossLoot, WargamesGuias
+## SavedVariables: ArsenalBiSCuenta
+## SavedVariablesPerCharacter: ArsenalBiSPersonaje
+
+Nucleo\Letra.lua
+Nucleo\Nucleo.lua
+Datos\Listas.lua
+Datos\ListaWargames.lua
+Datos\Origen.lua
+Nucleo\Catalogo.lua
+Nucleo\Objetos.lua
+Nucleo\Procedencia.lua
+Nucleo\Avance.lua
+Nucleo\Descripcion.lua
+Nucleo\Avisos.lua
+UI\Kit.lua
+UI\Ventana.lua
+UI\Equipo.lua
+UI\Listas.lua
+UI\Plan.lua
+UI\Paginas.lua
+UI\Ajustes.lua
+UI\Minimapa.lua
