@@ -6,10 +6,10 @@
 
 Compara tu equipo con el ideal de tu clase y te dice qué te falta y dónde conseguirlo.
 
-![versión](https://img.shields.io/badge/versión-2.1.1-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-2.1.2-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 2.1.1](https://github.com/kiljaiden/ArsenalBiS/releases/latest)**
+> **[Descargar la versión 2.1.2](https://github.com/kiljaiden/ArsenalBiS/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Arsenal BiS en el juego" width="900">

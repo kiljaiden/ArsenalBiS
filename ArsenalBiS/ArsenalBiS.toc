@@ -2,7 +2,7 @@
 ## Title: |cff5fd0f0Arsenal|r BiS
 ## Notes: Tu equipo ideal por clase, especialización y fase: qué llevas, qué te falta y dónde cae. /arsenal
 ## Author: Don Arequipa
-## Version: 2.1.1
+## Version: 2.1.2
 ## IconTexture: Interface\AddOns\ArsenalBiS\Media\Emblema
 ## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
 ## OptionalDeps: PathwatchBossLoot, WargamesGuias
