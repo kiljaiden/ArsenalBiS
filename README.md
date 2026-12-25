@@ -11,6 +11,10 @@ Compara tu equipo con el ideal de tu clase y te dice qué te falta y dónde cons
 > [!NOTE]
 > **[Descargar la versión 2.1.1](https://github.com/kiljaiden/ArsenalBiS/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Arsenal BiS en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Mi equipo
